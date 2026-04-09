@@ -2,12 +2,12 @@
 
 A demo React app showing how to embed the [@fern-api/search-widget](https://www.npmjs.com/package/@fern-api/search-widget) into a non-docs application. Built with Vite + React 19.
 
-**Live demo:** https://devinlogan.org/fern-search-widget-demo/
+**Live demo:** https://fern-demo.github.io/fern-search-widget-demo/
 
 ## Run Locally
 
 ```bash
-git clone https://github.com/devalog/fern-search-widget-demo.git
+git clone https://github.com/fern-demo/fern-search-widget-demo.git
 cd fern-search-widget-demo
 npm install
 npm run dev
