@@ -18,4 +18,4 @@ Then open http://localhost:5173 in your browser.
 ## Usage
 
 - Click the search bar in the top nav (or press `Cmd+K` / `Ctrl+K`) to open the Fern AI-powered search modal.
-- The search queries the [Fern documentation](https://buildwithfern.com/learn).
+- This demo queries the [Fern documentation](https://buildwithfern.com/learn), but the widget can be [configured to query any Fern-powered docs site]((https://buildwithfern.com/learn/docs/ai-features/ask-fern/search-widget)).
